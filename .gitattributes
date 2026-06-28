@@ -1,0 +1,11 @@
+# Auto-detect text files and normalize line endings to LF on commit
+* text=auto
+
+# Explicitly mark Python files to maintain consistent source formatting
+*.py text diff=python
+
+# Ensure structural data tables aren't mangled by cross-platform newline rewrites
+*.csv text eol=crlf
+
+# Documentation assets
+*.md text
